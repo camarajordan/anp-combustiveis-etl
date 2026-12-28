@@ -99,60 +99,66 @@
   "demo": null,
   "downloads": [
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa1-Relatorio.pdf",
-      "label": "Etapa 1 — Relatório inicial",
-      "fileName": "Etapa1-Relatorio.pdf",
-      "kind": "Entrega da etapa",
-      "size": 120259,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa2-Tratamento-de-Dados.docx",
-      "label": "Etapa 2 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa2-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 129404,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa3-Tratamento-de-Dados.docx",
-      "label": "Etapa 3 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa3-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 133961,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa4-Tratamento-de-Dados.docx",
-      "label": "Etapa 4 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa4-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 135338,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa5-Documentacao-do-Projeto.docx",
-      "label": "Etapa 5 — Documentação do projeto",
+      "label": "Etapa 5 — Documentação executiva final do projeto",
       "fileName": "Etapa5-Documentacao-do-Projeto.docx",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 106615,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa5-Tarefa5.pbix",
+      "href": null,
+      "label": "Etapa 1 — Relatório inicial",
+      "fileName": "Etapa1-Relatorio.pdf",
+      "kind": "Entrega da etapa",
+      "size": 120259,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 2 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa2-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 129404,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 3 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa3-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 133961,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa4-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 135338,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 5 — Painel Power BI (Tarefa 5.pbix)",
       "fileName": "Etapa5-Tarefa5.pbix",
       "kind": "Painel Power BI",
       "size": 3040662,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa6-Apresentacao-Precos-Combustiveis.pptx",
+      "href": null,
       "label": "Etapa 6 — Apresentação final (preços de combustíveis)",
       "fileName": "Etapa6-Apresentacao-Precos-Combustiveis.pptx",
       "kind": "Apresentação final",
       "size": 6194569,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ]
 }
