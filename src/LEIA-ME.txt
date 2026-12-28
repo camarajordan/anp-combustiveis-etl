@@ -1,0 +1,1 @@
+Versao para inspecao: arquivos de codigo e documentacao selecionados; bases CSV, historico .git e configuracoes sensiveis foram removidos ou redigidos.
